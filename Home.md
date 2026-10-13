@@ -3,7 +3,9 @@ The XRP Quadruped Robot Dog is a low-cost, 3D-printed, 12-servo robotic dog cont
 Final project logic =
 <img width="1536" height="1024" alt="636628181-4282fd57-868e-4087-9aa1-41a971adaf3c" src="https://github.com/user-attachments/assets/c04ea453-e01d-4277-8355-46e4673a138a" />
 
- 
+https://youtube.com/shorts/ZQx43qkJ_Z4
+
+https://youtube.com/shorts/EeVVQ6b2oZk
 
 Camera sees face ↓ Raspberry Pi 5 recognizes you ↓ If face == authorized person ↓ Raspberry Pi allows commands ↓ Command is sent by Bluetooth to XRP ↓ XRP runs the correct movement file
 
